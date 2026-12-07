@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Arjun AI</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_phone">Phone &amp; Offline</string>
+    <string name="nav_settings">Settings</string>
+    <string name="status_online">Online · Gemini</string>
+    <string name="status_offline">Offline Mode</string>
+    <string name="offline_banner_title">Offline Mode Active</string>
+    <string name="offline_banner_body">Internet is required for Gemini AI replies. Local clock, saved info, notes, and safe phone shortcuts still work.</string>
+    <string name="mic_permission_title">Microphone Permission</string>
+    <string name="mic_permission_rationale">Arjun AI only listens when you tap the microphone button. Conversations are never recorded secretly or in the background.</string>
+    <string name="clear_history_title">Clear Chat History?</string>
+    <string name="clear_history_body">This permanently removes your local conversation history from this device.</string>
+    <string name="error_no_internet">You are offline. Connect to the internet for AI responses, or use Phone &amp; Offline tools.</string>
+</resources>

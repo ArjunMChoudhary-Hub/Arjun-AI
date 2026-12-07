@@ -1,0 +1,6 @@
+{
+  "name": "Arjun AI",
+  "description": "Multilingual AI personal assistant supporting Hindi, English, Marathi, and Marwari with voice interaction, phone shortcuts, and offline mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
